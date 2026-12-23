@@ -72,15 +72,15 @@ const products = [
   price: 350,
   stock: 6,
   description: "Pouf rond en cuir brodé à la main, livré non rembourré."
-}
- {
+  },
+  {
   id: 10,
   name: "Babouches brodées de Fès",
   category: "Maroquinerie",
   price: 220,
   stock: 12,
   description: "Babouches brodées à la main, en cuir de Fès."
-}
+  }
 ];
 
 module.exports = products;
